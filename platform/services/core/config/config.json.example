@@ -1,0 +1,12 @@
+{
+  "server": {
+    "port": 1234
+  },
+  "mysql": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "example_user",
+    "password": "pwd",
+    "dbname": "talk2me"
+  }
+}
