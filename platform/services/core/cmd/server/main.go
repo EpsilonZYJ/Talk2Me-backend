@@ -1,12 +1,16 @@
 package main
 
-import "github.com/gin-gonic/gin"
+import (
+	"platform/core/internal/bootstrap"
+	"platform/core/internal/config"
+)
 
 func main() {
-	router := gin.Default()
-
-	err := router.Run(":8080")
+	config.InitConfig()
+	app, err := bootstrap.NewApp(config.Config)
 	if err != nil {
 		panic(err)
 	}
+	app.Start(config.Config)
+
 }
